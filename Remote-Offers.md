@@ -32,4 +32,5 @@ adobe.target.ext.remoteoffers.init(
 
 ##Demo 
 [Remote Offers Example](http://lab.adobetarget.com/immerse/single-mbox/?swap)
-[Default content without remote offers](http://lab.adobetarget.com/immerse/single-mbox/)
+
+Default content with [no remote offers](http://lab.adobetarget.com/immerse/single-mbox/)
