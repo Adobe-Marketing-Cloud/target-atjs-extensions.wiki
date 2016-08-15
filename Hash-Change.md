@@ -2,7 +2,7 @@ Many single page applications update the URL on view changes. We can use these U
 
 ##Example: Put this code after at.js to trigger mbox calls on pushState/hashchange:  
 
-[Example Code](http://adobe-marketing-cloud.github.io/target-sdk-libraries/demos/examples/angular/js/offers.js)
+[Example Code](http://adobe-marketing-cloud.github.io/target-atjs-extensions/examples/angular/js/offers.js)
 
 
 **Data Layer:** Update your data layer before processing the URL change, if possible, to maximize potential usage with Target.
@@ -10,4 +10,4 @@ Many single page applications update the URL on view changes. We can use these U
 **DTM:** Event-based rules using the "pushState/hashChange" condition can be used to trigger mbox calls instead of the Example code below.  There is an additional roundtrip needed to retrieve code from DTM before making the mbox call.
 
 ##Demo:
-[hashChange Example](http://adobe-marketing-cloud.github.io/target-sdk-libraries/demos/examples/angular/hash_change_event.html)
+[hashChange Example](http://adobe-marketing-cloud.github.io/target-atjs-extensions/examples/angular/hash_change_event.html)
