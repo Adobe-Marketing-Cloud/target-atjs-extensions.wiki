@@ -1,18 +1,19 @@
 **Angular UIRouter** extension for at.js library uses promises (delayed objects) within states to provide a "flicker-free" implementation on view changes.  This approach could be used in an application using Angular's `UIRouter` module.  Conveniently, this extension can be added to the application using DTM.
 
 ##Prerequisites: 
-  1. AT.js library
+  1. at.js library
   1. Angular library 
   1. Angular UIRouter module 
 
 ##Integration Instructions:
   1. Use at.js without the auto-created mbox
-  1. Add the extension [adobe.target.ext.angular.lib+uirouter.js](https://github.com/Adobe-Marketing-Cloud/target-spa-extensions/blob/master/src/angular/adobe.target.ext.angular.lib%2Buirouter.js) to your page after _angular.js_ and _at.js_ OR add the extension to the end of _at.js_ in the Target Tool configuration of DTM.  
+  1. Choose an appropriate [extension distribution](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/tree/master/angular/ui-router/dist) and include it. **Note**: `at-angular-common` extension is required by `at-angular-ui-router` extension, so if you'll be using only one of the Angular extensions in your project, it makes sense to include the `+common` version. Otherwise, you'll probably want to include the [at-angular-common extension](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/tree/master/angular/common/dist) separately, and choose the distribution without `+common`.
+  1. The extension should be added to your page after _angular.js_, _angular-ui-router.js_ and _at.js_ OR it could be added to the end of _at.js_ in the Target Tool configuration of DTM.
   1. Initialize with `adobe.target.ext.angular.initStates` method by passing your Angular module as an argument. In DTM you might need to include this as a Sequential Javascript snippet in a Page Load Rule triggered at the Bottom of the Page. 
 
 Simple example:
 ``` javascript
-adobe.target.ext.angular.initStates(app);  // where app is a required argument, reference to an Angular module, can be object or string name
+adobe.target.ext.angular.initStates(app);  // where app is a required argument, reference to an Angular module, can be an object or a string name
 ```
 
 Example with all available options:
@@ -30,4 +31,4 @@ adobe.target.ext.angular.initStates(app,     // Angular module, object reference
 ```  
 
 ##Demo 
-[State Change Example](http://adobe-marketing-cloud.github.io/target-sdk-libraries/demos/examples/angular/state_change_demo.html)
+[State Change Example](http://adobe-marketing-cloud.github.io/target-atjs-extensions/examples/angular/state_change_demo.html)
