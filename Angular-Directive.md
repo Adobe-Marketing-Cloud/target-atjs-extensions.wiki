@@ -32,4 +32,4 @@ adobe.target.ext.angular.initDirective(app, // Angular module, object reference 
 ```  
 
 ##Demo 
-[Angular Directive Example](http://adobe-marketing-cloud.github.io/target-sdk-libraries/demos/examples/angular/directive_example.html#/view1)
+[Angular Directive Example](http://adobe-marketing-cloud.github.io/target-atjs-extensions/demos/examples/angular/directive_example.html#/view1)
