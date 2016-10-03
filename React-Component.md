@@ -33,7 +33,7 @@ For more details, [check out the extension README](https://github.com/Adobe-Mark
 ##ES6 Module
 
 The component is also available as a ES6 **.JSX** module (`at-react-component-wp-X.X.X.jsx`), to be composed into React apps already making use of transpiling/bundling tools, such as [Babel](https://babeljs.io/) and [Webpack](https://webpack.github.io).  
-Note: the current version of the component is to be used only on the client-side. Support for server-side rendering may be provided in a future release.
+**Note:** the current version of the component is to be used only on the client-side. Support for server-side rendering may be provided in a future release.
 
 ##Demos 
 [Simple React Component Example](http://adobe-marketing-cloud.github.io/target-atjs-extensions/examples/react/react_component_demo.html)  
