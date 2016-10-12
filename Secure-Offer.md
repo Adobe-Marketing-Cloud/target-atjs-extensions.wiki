@@ -8,7 +8,7 @@ The extension is intended as a drop-in replacement for `getOffer()`, featuring t
 ##Integration Instructions:
   1. Include **at.js**
   1. Choose an appropriate [at-secure-offer extension distribution](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/tree/master/secure-offer/dist) and add it to your page after **at.js** OR add the extension to the end of **at.js** in the Target Tool configuration of DTM.
-  1. Replace `adobe.target.getOffer(options)` calls in your application with `adobe.target.ext.getSecureOffer(options)`. (see [the extension README](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/tree/master/secure-offer) for additional info).  
+  1. Replace `adobe.target.getOffer(options)` calls in your application with `adobe.target.ext.getSecureOffer(options)` (see [the extension README](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/tree/master/secure-offer) for additional info).  
 This will sanitize all CSS and HTML offer content, removing any Javascript code and any potential arbitrary code execution vulnerabilities, that might be present in fetched offer content.
 
 ##Example
