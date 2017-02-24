@@ -1,5 +1,9 @@
 **React Component** extension for at.js library exposes a React Component that acts as a container for offers delivered by **at.js**.  
 
+##Important notes
+  1. The current version of the component is to be used only on the **client-side**. Support for **server-side** rendering will be provided in a future release;
+  1. Only offers created in the Form-based Composer are supported, there is no support yet for visual offers created in VEC (Visual Experience Composer)
+
 ##Prerequisites 
   1. AT.js library
   1. React and React-dom libraries 
@@ -33,7 +37,6 @@ For more details, [check out the extension README](https://github.com/Adobe-Mark
 ##ES6 Module
 
 The component is also available as a ES6 **.JSX** module (`at-react-component-wp-X.X.X.jsx`), to be composed into React apps already making use of transpiling/bundling tools, such as [Babel](https://babeljs.io/) and [Webpack](https://webpack.github.io).  
-**Note:** the current version of the component is to be used only on the client-side. Support for server-side rendering may be provided in a future release.
 
 ##Demos 
 [Simple React Component Example](http://adobe-marketing-cloud.github.io/target-atjs-extensions/examples/react/react_component_demo.html)  
