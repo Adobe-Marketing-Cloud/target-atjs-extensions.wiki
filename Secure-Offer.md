@@ -27,3 +27,4 @@ adobe.target.ext.getSecureOffer({
 ##Notes
 * The extension will strip the HTML/CSS offer content of any Javascript code, as well as of any potential arbitrary code execution vulnerabilities that might be present in offer content, such as `onclick, onload, onerror` attributes, obfuscated `<script>` tags, etc.
 * Fetched offers will also be stripped of any plugins
+* Current version of the extension uses (Google Caja JsHtmlSanitizer)[https://github.com/google/caja/wiki/JsHtmlSanitizer]. In future versions support for other sanitizers, such as (DOMPurify)[https://github.com/cure53/DOMPurify] may be added.
