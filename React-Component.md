@@ -1,7 +1,7 @@
 **React Component** extension for at.js library exposes a React Component that acts as a container for offers delivered by **at.js**.  
 
 ## Important notes
-  1. The current version of the component is to be used only on the **client-side**. Support for **server-side** rendering will be provided in a future release;
+  1. The current version of the component is to be used only on the **client-side**. Support for **server-side** rendering is in beta;
   1. Only offers created in the Form-based Composer are supported, there is no support yet for visual offers created in VEC (Visual Experience Composer)
 
 ## Prerequisites 
