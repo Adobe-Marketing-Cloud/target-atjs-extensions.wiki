@@ -25,8 +25,7 @@ adobe.target.ext.angular.initRoutes(app,     // Angular module, object reference
         selector: 'body',                    // CSS selector to inject Target content to, optional
         timeout: 5000,                       // Target call timeout
         allowedRoutesFilter: [],             // Blank for all routes or restrict to specific routes: ['/','/about','/item/:id']
-        disallowedRoutesFilter: [],          // Exclude specific routes: ['/login','/privacy']
-        debug: true                          // Print console statements
+        disallowedRoutesFilter: []          // Exclude specific routes: ['/login','/privacy']
     });
 ```  
 
