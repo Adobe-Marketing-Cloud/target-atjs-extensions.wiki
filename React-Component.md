@@ -31,7 +31,7 @@ onRender: function () {
   5. The content enclosed by the Target component will be hidden initially, and later will be either made visible (in case of an issue with offer fetching/applying) or replaced with fetched Target offers (on successful offer retrieval).
 
 ## Options
-The component can be configured by passing **at.js** `options` at app runtime, by passing new component props via the component's element attributes.  
+The component can be configured by passing **at.js** `options` at app runtime as new component props via the component's element attributes.  
 This way, new content can be fetched and applied once a parent component updates the Target component's props by passing it new or updated data attributes.
 For more details, [check out the extension README](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/tree/master/react/component) and see the [demos](#Demos) in action.
 
