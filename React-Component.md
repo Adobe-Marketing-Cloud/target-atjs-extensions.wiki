@@ -16,7 +16,7 @@ import createTargetComponent from '@adobe/target-react-component';
 
 let Target = createTargetComponent(React);
 ```
-  1. And include it in your app components' _onRender()_ methods (**data-mbox** prop is mandatory):
+  4. Then include it in your app components' _onRender()_ methods (**data-mbox** prop is mandatory):
 ``` javascript
 onRender: function () {
   return (
@@ -28,7 +28,7 @@ onRender: function () {
   );
 }
 ```
-  1. The content enclosed by the Target component will be hidden initially, and later will be either made visible (in case of an issue with offer fetching/applying) or replaced with fetched Target offers (on successful offer retrieval).
+  5. The content enclosed by the Target component will be hidden initially, and later will be either made visible (in case of an issue with offer fetching/applying) or replaced with fetched Target offers (on successful offer retrieval).
 
 ## Options
 The component can be configured by passing **at.js** `options` at app runtime, by passing new component props via the component's element attributes.  
