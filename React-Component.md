@@ -9,10 +9,10 @@
 
 ## Integration Instructions
   1. Include **at.js**;
-  1. Choose an appropriate [extension distribution](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/tree/master/react/component/dist) and include it in your app's dependencies;
+  1. Install target-react-component: `npm install @adobe/target-react-component --save`;
   1. In your React app, initialize the Target component like this:
 ``` javascript
-import createTargetComponent from 'at-react-component';
+import createTargetComponent from '@adobe/target-react-component';
 
 let Target = createTargetComponent(React);
 ```
