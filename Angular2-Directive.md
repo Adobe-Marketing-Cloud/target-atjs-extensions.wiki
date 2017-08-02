@@ -10,7 +10,7 @@
   1. Import Target directive and service in your AppModule:
 ```javascript
 import ...
-import { AppComponent } from './app.component';
+import { TargetModule } from '@adobe/target-ng-module';
 @NgModule({
   declarations: [
     AppComponent
@@ -22,7 +22,7 @@ import { AppComponent } from './app.component';
   ],
 ...
 ```
-  1. Once the library is imported, you can use Target mbox directive in your Angular application:
+  4. Once the library is imported, you can use Target mbox directive in your Angular application:
 ```javascript
 // Specify Target options in your app.component.ts 
 @Component({
@@ -41,6 +41,10 @@ export class AppComponent {
   Default content
 </div>
 ```
+
+## Options
+Additional Target options can be specified in `targetOpts`, such as `timeout` and at.js `params`.  
+For more details, [check out the extension README](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/tree/master/angular2/module) and see the [demo](#Demo) in action.
 
 ## Demo 
 [Angular2 Directive Example](http://adobe-marketing-cloud.github.io/target-atjs-extensions/examples/angular2/directive/dist/)
