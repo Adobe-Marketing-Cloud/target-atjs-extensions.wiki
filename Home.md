@@ -4,6 +4,7 @@ Adobe Target extensions for `at.js` to support Single Page Application (SPA) imp
 * [Angular ngRoute](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/wiki/Angular-ngRoute)
 * [Angular UIRouter](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/wiki/Angular-UIRouter)
 * [Angular Directive](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/wiki/Angular-Directive)
+* [Angular2 Directive](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/wiki/Angular2-Directive)
 * [React Component](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/wiki/React-Component)
 * [Hash Change](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/wiki/Hash-Change)
 * [Custom Event](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/wiki/Custom-Event)
