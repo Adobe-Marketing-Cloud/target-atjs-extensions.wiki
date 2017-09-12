@@ -9,13 +9,13 @@ Conveniently, this extension implementation can be added to the application usin
 
 ## Quick Integration Instructions:
   1. Include at.js;
-  1. Include **UniversalSPA** bundle code right after at.js;
+  1. Include [**UniversalSPA** bundle code](http://lab.adobetarget.com/at-js/angular-universal/js/universal-spa.combined.min.js) right after at.js;
 
 ## Advanced Integration Instructions:
   1. Include at.js;
-  1. Include **UniversalSPA** right after at.js;
+  1. Include [**UniversalSPA**](http://lab.adobetarget.com/at-js/angular-universal/js/universal-spa.js) right after at.js;
   1. Include **UniversalSPA Router** right after **UniversalSPA** OR, instead of this extension helper, fire Target call at any moment (say, after your data layer update) using this line: `var evt=new CustomEvent('atx-target-call-ready',{detail:{mbox:'target-global-mbox'}});document.dispatchEvent(evt);`;
-  1. Optionally, add polyfill for MutationObserver before **UniversalSPA Router** code to support IE 9-10; 
+  1. Optionally, add [polyfill for MutationObserver](http://lab.adobetarget.com/at-js/angular-universal/js/polyfill.js) before **UniversalSPA Router** code to support IE 9-10; 
 
 
 ## Configuration:
@@ -33,21 +33,21 @@ adobe.target.ext.universalspa.router({
     {
         mbox: 'target-global-mbox',
         params: {foo: 'bar'}
-        /* // When SPA URL does not chnage to trigger Target call, use domEventNotifications;
+        // When SPA URL does not chnage to trigger Target call, use domEventNotifications;
         // domEventNotifications responds to listed events to trigger calls for specified selector elements
         ,domEventNotifications: {
           //list of events to trigger calls for selector element and allowed/disallowed paths
           click: [{ allow: ['#/step'], selector: '#submit-step2' }, { allow: ['#/step'], selector: '#submit-step3' 
         }]
-        }*/
+        }
     }
-    /* // Regional Mbox example with all options
+    // Regional Mbox example with all options
     ,{
         mbox: 'regional-mbox-1', //required mbox name
         selector: '.section > .head', //required element selector
         allow: ['#/'], //fires on #/ paths
         disallow: ['#/services','#/pricing','#/about','#/contact'] //will not fire
-    }*/
+    }
   ]
   // This routine is perfect for resetting Visitor Id state to renew SDID values
   ,beforeTargetRequest: function(rule){
