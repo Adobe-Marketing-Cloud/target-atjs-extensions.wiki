@@ -1,6 +1,6 @@
 **Universal SPA** extension for at.js library provides a framework independent SPA implementation to trigger Target calls on both initial page loads and following view changes. It uses native Web API **_MutationObserver_** to react to DOM changes and fire Target call for every new URL value.
 
-**Universal SPA** consists of two at.js extensions: required one is **UniversalSPA** (receives rules to fire Target calls) and optional one **UniversalSPA Router** (contains logic with rules for when to pass calls to UniversalSPA). You may wish to use your own logic instead of **Universal SPA Router** to pass rules to UniversalSPA, for example, after your DTM layer update. **Universal SPA** works for any SPA or regular website.
+**Universal SPA** consists of two at.js extensions: required one is **UniversalSPA** (receives rules to fire Target calls) and optional one **UniversalSPA Router** (contains logic with rules for when to pass calls to **UniversalSPA**). You may wish to use your own logic instead of **UniversalSPA Router** to pass rules to UniversalSPA, for example, after your DTM layer update. This extension works for any SPA or regular website.
 
 Conveniently, this extension implementation can be added to the application using DTM.
 
@@ -9,12 +9,12 @@ Conveniently, this extension implementation can be added to the application usin
 
 ## Quick Integration Instructions:
   1. Include at.js;
-  1. Include UniversalSPA bundle code right after at.js;
+  1. Include **UniversalSPA** bundle code right after at.js;
 
 ## Advanced Integration Instructions:
   1. Include at.js;
   1. Include **UniversalSPA** right after at.js;
-  1. Include **UniversalSPA Router** right after **UniversalSPA**;
+  1. Include **UniversalSPA Router** right after **UniversalSPA** OR, instead of this extension helper, fire Target call at any moment (say, after your data layer update) using this line: `var evt=new CustomEvent('atx-target-call-ready',{detail:{mbox:'target-global-mbox'}});document.dispatchEvent(evt);`;
   1. Optionally, add polyfill for MutationObserver before **UniversalSPA Router** code to support IE 9-10; 
 
 
