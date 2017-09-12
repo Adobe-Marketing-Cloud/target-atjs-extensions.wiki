@@ -17,9 +17,7 @@ Conveniently, this extension implementation can be added to the application usin
   1. Include **UniversalSPA Router** right after **UniversalSPA**, 
   OR, 
   instead of this extension helper, fire Target call at any moment (say, after your data layer update) using this line: 
-
 `var evt=new CustomEvent('atx-target-call-ready',{detail:{mbox:'target-global-mbox'}});document.dispatchEvent(evt);`
-
   1. Optionally, add [polyfill for MutationObserver](http://lab.adobetarget.com/at-js/angular-universal/js/polyfill.js) before **UniversalSPA Router** code to support IE 9-10; 
 
 
