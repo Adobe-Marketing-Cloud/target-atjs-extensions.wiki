@@ -44,7 +44,7 @@ adobe.target.getSecureOffer({
         });
     },
     error: function(status, error) {
-        console.log(status, error);
+        console.warn(status, error);
     }
 });
 ```
