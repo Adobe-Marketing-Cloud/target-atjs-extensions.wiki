@@ -24,6 +24,31 @@ adobe.target.ext.getSecureOffer({
 });
 ```
 
+## Example replacing Target Global Mbox call
+First, disable global mbox auto create (this must be placed before at.js in the page):
+```html
+<script type="text/javascript">
+    window.targetGlobalSettings = {
+        globalMboxAutoCreate: false
+    }
+</script>
+```
+Next, call getSecureOffer/applyOffer for Target global mbox (this assumes the global mbox name is `target-global-mbox`):
+``` javascript
+adobe.target.getSecureOffer({
+    mbox: 'target-global-mbox',
+    success: function(offer) {
+        adobe.target.applyOffer({
+            mbox: 'target-global-mbox',
+            offer: offer
+        });
+    },
+    error: function(status, error) {
+        console.log(status, error);
+    }
+});
+```
+
 ## Notes
 * The extension will strip the HTML/CSS offer content of any Javascript code, as well as of any potential arbitrary code execution vulnerabilities that might be present in offer content, such as `onclick, onload, onerror` attributes, obfuscated `<script>` tags, etc.
 * Fetched offers will also be stripped of any plugins / customCode actions
