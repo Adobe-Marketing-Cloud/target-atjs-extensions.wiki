@@ -1,10 +1,10 @@
 **Angular2 Directive** extension for at.js library provides a "flicker-free" implementation of an **mbox** Target directive, to be used in Angular2 components.
 
-## Prerequisites: 
+## Prerequisites
   1. AT.js library
   1. Angular2 app 
 
-## Integration Instructions:
+## Integration Instructions
   1. Include **at.js** in your `.angular-cli.json`'s `scripts` configuration array;
   1. Install the extension from NPM: `npm install @adobe/target-ng-module -P`;
   1. Import Target directive and service in your AppModule:
