@@ -36,5 +36,4 @@ This way, new content can be fetched and applied once a parent component updates
 For more details, [check out the extension README](https://github.com/Adobe-Marketing-Cloud/target-atjs-extensions/tree/master/react/component) and see the [demos](#Demos) in action.
 
 ## Demos 
-[Simple React Component Example](http://adobe-marketing-cloud.github.io/target-atjs-extensions/examples/react/react_component_demo.html)  
-[Full-blown React SPA Example](http://adobe-marketing-cloud.github.io/target-atjs-extensions/react-recs-demo/)
+[Simple React Component Example](http://adobe-marketing-cloud.github.io/target-atjs-extensions/examples/react/react_component_demo.html)
