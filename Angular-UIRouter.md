@@ -26,7 +26,6 @@ adobe.target.ext.angular.initStates(app,     // Angular module, object reference
         timeout: 5000,                       // Target call timeout
         allowedRoutesFilter: [],             // Blank for all routes or restrict to specific routes: ['/','/about','/item/:id']
         disallowedRoutesFilter: [],          // Exclude specific routes: ['/login','/privacy']
-        debug: true                          // Print console statements
     });
 ```  
 
