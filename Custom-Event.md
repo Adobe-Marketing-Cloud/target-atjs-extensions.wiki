@@ -10,21 +10,21 @@ If your single page application does not update the URL on view change, consider
 ##Example: Put this code after at.js to trigger mbox calls on custom events:  
 
 ``` javascript
-// ie9+, needs ie8 support
 // Listen for the event broadcast by the framework when it processes a view change
 window.addEventListener('NAME_OF_YOUR_CUSTOM_EVENT_THAT_FIRES_AFTER_UPDATING_THE_DATA_LAYER',
     function(e) {
         adobe.target.getOffer({
-            "mbox": "target-global-mbox",
-            "params": {
-                "trigger": "customEvent"
+            mbox: 'target-global-mbox',
+            params: {
+                trigger: 'customEvent'
             },
-            "success": function(offer) {
+            success: function(offer) {
                 adobe.target.applyOffer({
+                    mbox: 'target-global-mbox',
                     offer: offer
                 });
             },
-            "error": function(status, error) {}
+            error: function(status, error) {}
         });
     }
 );
