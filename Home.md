@@ -1,3 +1,5 @@
+> Please note these extensions are outdated.
+
 Adobe Target extensions for `at.js` to support Single Page Application (SPA) implementations. These extensions are provided free to developers as a starting point to integrate `at.js` with SPA. Customization may be required to integrate successfully with your SPA, with which Adobe Consulting can help.
 
 
